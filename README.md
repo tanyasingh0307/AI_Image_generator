@@ -1,22 +1,22 @@
-# 🎨 AI Image Generator
+#  AI Image Generator
 
 An AI-powered image generation web application built using **HTML, CSS, and JavaScript**. Users can enter a text prompt, generate AI-created images using the Hugging Face Inference API, and view results in a clean, responsive gallery.
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 📝 Generate AI images from text prompts
-- 🤖 Powered by Hugging Face Inference API
-- 🌓 Dark/Light theme toggle
-- 🎲 Random prompt generator
-- 🖼️ Dynamic image gallery
-- 📱 Fully responsive design
-- ⚡ Fast and user-friendly interface
+- Generate AI images from text prompts
+- Powered by Hugging Face Inference API
+- Dark/Light theme toggle
+- Random prompt generator
+- Dynamic image gallery
+- Fully responsive design
+- Fast and user-friendly interface
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - HTML5
 - CSS3
@@ -25,7 +25,7 @@ An AI-powered image generation web application built using **HTML, CSS, and Java
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 AI_Image_Generator/
@@ -38,7 +38,7 @@ AI_Image_Generator/
 
 ---
 
-## 📸 Preview
+## Preview
 
 > Add screenshots of your project here.
 
@@ -52,7 +52,7 @@ screenshots/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 1. Clone the repository
 
@@ -70,7 +70,7 @@ cd AI_Image_Generator
 
 ---
 
-## 🔑 API Setup
+## API Setup
 
 This project uses the **Hugging Face Inference API**.
 
@@ -84,7 +84,7 @@ const API_KEY = "YOUR_HUGGING_FACE_API_KEY";
 
 ---
 
-## 💡 How to Use
+## How to Use
 
 1. Enter a text prompt.
 2. Choose the number of images.
@@ -94,7 +94,7 @@ const API_KEY = "YOUR_HUGGING_FACE_API_KEY";
 
 ---
 
-## 📌 Future Improvements
+## Future Improvements
 
 - Download generated images
 - Image history
@@ -105,7 +105,7 @@ const API_KEY = "YOUR_HUGGING_FACE_API_KEY";
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome!
 
@@ -117,19 +117,14 @@ Contributions are welcome!
 
 ---
 
-## ⭐ Support
+##  Support
 
 If you like this project, consider giving it a ⭐ on GitHub!
 
 ---
 
-## 📄 License
 
-This project is licensed under the MIT License.
-
----
-
-## 👩‍💻 Author
+## Author
 
 **Tanya Singh**
 
